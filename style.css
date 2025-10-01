@@ -1,0 +1,97 @@
+h1{
+  font-size: 40px;
+}
+
+p{
+  font-size: 20px;
+}
+
+ul li{
+  font-size: 20px;
+}
+
+/* ======================== Pseudo-Classes ======================== */
+
+/* State-based selectors */
+h1:hover{
+    background-color: blue;
+
+}
+
+button:active{
+    background-color: black;
+    color: white;
+}
+
+input:focus{
+  outline: 2px solid green;
+  background-color: rgb(194, 48, 48);
+}
+
+input:valid{
+  background-color: greenyellow;
+}
+
+input:invalid{
+  background-color: red;   
+}
+
+a:link{
+  color: darkgoldenrod;
+}
+
+
+li:first-child {
+  color: red;
+}
+
+li:last-child {
+  color: blue;
+}
+
+/* Selects every second list item (even numbers) */
+li:nth-child(2n) {
+  background-color: #f0f0f0;
+}
+
+a:visited{
+    background-color: red;
+    color: green;
+}
+
+
+/* ======================== Pseudo-Elements ======================== */
+
+/* Inserting content ::before and ::after */
+p.notes::before {
+  content: "Note: ";
+  color: #d9534f;
+}
+
+p.notes::after {
+    content: "after (end)";
+    color: cadetblue;
+}
+
+p.intro::first-letter {
+  font-size: 2em;
+  color: #007bff;
+}
+
+p.intro::first-line {
+  color: crimson;
+}
+
+::placeholder{
+  color: rgb(9, 163, 177);
+}
+
+::marker{
+  color: darkgreen;
+}
+
+/* Styling selected text (::selection) */
+::selection {
+  background-color: yellow;
+  color: black;
+}

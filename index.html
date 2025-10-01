@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pseudo-Elements and Pseudo-Classes (CSS TASK 14)</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <h1>Hover Me</h1>
+
+    <p class="intro">Only Select first line (p.intro::first-line)........................ Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur ipsum aliquid, odit mollitia sunt enim animi magni quia Lorem ipsum  This is the second line </p>
+
+    <p>
+        <a href="#">Go next (visited)</a>
+        <input id="focus" type="text" placeholder="Type here (:focus)">
+        <input type="email" valid placeholder="enter your email">
+        <input type="text" invalid>
+        <button>Active</button>
+    </p>
+
+    <ul class="list-items">
+        <li>First Item (:first-child)</li>
+        <li>Second Item (:nth-child(2n) - Even)</li>
+        <li>Third Item</li>
+        <li>Fourth Item (:nth-child(2n) - Even)</li>
+        <li>Fifth Item (:last-child)</li>
+    </ul>
+    
+    <p class="notes">This paragraph demonstrates the ::before pseudo-element by inserting text at the beginning.</p>
+
+</body>
+</html>
